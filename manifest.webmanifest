@@ -1,0 +1,15 @@
+{
+  "name": "Spunta", "short_name": "Spunta", "description": "Gli obiettivi della giornata, da spuntare in un tocco.",
+  "lang": "it", "id": "./", "start_url": "./", "scope": "./", "display": "standalone", "orientation": "portrait",
+  "background_color": "#bfe0ff", "theme_color": "#bfe0ff",
+  "icons": [
+    { "src": "icone/icona-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icone/icona-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icone/icona-piena-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Aggiungi obiettivo", "url": "./#nuovo", "icons": [{ "src": "icone/icona-192.png", "sizes": "192x192" }] },
+    { "name": "Prepara domani", "url": "./#prepara", "icons": [{ "src": "icone/icona-192.png", "sizes": "192x192" }] },
+    { "name": "Cosa ho fatto oggi", "url": "./#riepilogo", "icons": [{ "src": "icone/icona-192.png", "sizes": "192x192" }] }
+  ]
+}
